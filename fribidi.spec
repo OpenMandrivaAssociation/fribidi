@@ -13,10 +13,10 @@
 Summary:	Library to support Bi-directional scripts
 Name:		fribidi
 Version:	1.0.16
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Internationalization
-Url:		https://fribidi.org
+Url:		https://github.com/fribidi/fribidi
 Source0:	https://github.com/fribidi/fribidi/releases/download/v%{version}/%{name}-%{version}.tar.xz
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	meson
