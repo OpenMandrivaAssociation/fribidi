@@ -12,8 +12,8 @@
 
 Summary:	Library to support Bi-directional scripts
 Name:		fribidi
-Version:	1.0.16
-Release:	2
+Version:	1.0.18
+Release:	1
 License:	LGPLv2+
 Group:		System/Internationalization
 Url:		https://github.com/fribidi/fribidi
