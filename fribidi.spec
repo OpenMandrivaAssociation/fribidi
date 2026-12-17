@@ -21,6 +21,11 @@ Source0:	https://github.com/fribidi/fribidi/releases/download/v%{version}/%{name
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	meson
 %if %{with compat32}
+# clang 23 -m32 links compiler-rt from the i686 cross toolchain.
+BuildRequires:	cross-i686-openmandriva-linux-gnu-clang
+BuildRequires:	cross-i686-openmandriva-linux-gnu-libc
+BuildRequires:	cross-i686-openmandriva-linux-gnu-binutils
+BuildRequires:	cross-i686-openmandriva-linux-gnu-gcc
 BuildRequires:	devel(libglib-2.0)
 %endif
 
@@ -121,6 +126,7 @@ package.
 %files
 %doc README AUTHORS ChangeLog TODO THANKS NEWS
 %{_bindir}/fribidi
+%{_mandir}/man1/*
 
 %files -n %{libname}
 %{_libdir}/libfribidi.so.%{major}*
